@@ -1,8 +1,8 @@
 {
-  "sincronizado_em": "2026-12-10",
+  "sincronizado_em": "2026-12-11",
   "periodo": {
-    "inicio": "2026-11-10",
-    "fim": "2026-12-10"
+    "inicio": "2026-11-11",
+    "fim": "2026-12-11"
   },
   "saude_hoje": {
     "fc_repouso": null,
@@ -18,41 +18,41 @@
     "hidratacao_ml": null
   },
   "saude_ontem": {
-    "fc_repouso": 62,
-    "stress_medio": 40,
-    "passos": 4992,
-    "calorias_ativas": 398.0,
-    "body_battery_carregado": 43,
-    "body_battery_gasto": 29
+    "fc_repouso": 56,
+    "stress_medio": 29,
+    "passos": 2294,
+    "calorias_ativas": 81.0,
+    "body_battery_carregado": 57,
+    "body_battery_gasto": 25
   },
   "sono": {
-    "data": "2026-12-09",
-    "duracao_total_min": 449,
-    "profundo_min": 76,
-    "rem_min": 93,
-    "leve_min": 280,
-    "acordado_min": 16,
-    "numero_despertares": 1,
-    "score_geral": 83,
-    "score_classificacao": "GOOD",
-    "rem_percentual": 21,
+    "data": "2026-12-10",
+    "duracao_total_min": 475,
+    "profundo_min": 41,
+    "rem_min": 94,
+    "leve_min": 340,
+    "acordado_min": 31,
+    "numero_despertares": 2,
+    "score_geral": 73,
+    "score_classificacao": "FAIR",
+    "rem_percentual": 20,
     "duracao_classificacao": "EXCELLENT",
-    "stress_sono_classificacao": "FAIR",
-    "spo2_media": 97.0,
-    "spo2_minima": 84,
+    "stress_sono_classificacao": "POOR",
+    "spo2_media": 96.0,
+    "spo2_minima": 85,
     "spo2_maxima": 100,
-    "respiracao_media": 17.0,
-    "stress_medio_sono": 27.0,
-    "fc_media_sono": 66.0,
+    "respiracao_media": 16.0,
+    "stress_medio_sono": 32.0,
+    "fc_media_sono": 65.0,
     "hrv_noturno": null,
     "hrv_status": null,
-    "feedback": "POSITIVE_LONG_AND_CALM"
+    "feedback": "NEGATIVE_LONG_BUT_NOT_RESTORATIVE"
   },
   "sono_semana_anterior": {
-    "data": "2026-12-03",
-    "duracao_total_min": 427,
-    "score_geral": 96,
-    "spo2_minima": 85
+    "data": "2026-12-04",
+    "duracao_total_min": 438,
+    "score_geral": 86,
+    "spo2_minima": 83
   },
   "prontidao_treino": {
     "score": null,
@@ -69,8 +69,8 @@
     "recuperacao_necessaria_min": null
   },
   "composicao_corporal": {
-    "peso_kg": 73.7,
-    "data_peso": "2026-11-10",
+    "peso_kg": 74.4,
+    "data_peso": "2026-11-11",
     "gordura_percentual": null,
     "massa_muscular_kg": null
   },
