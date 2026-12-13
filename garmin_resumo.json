@@ -1,8 +1,8 @@
 {
-  "sincronizado_em": "2026-12-12",
+  "sincronizado_em": "2026-12-13",
   "periodo": {
-    "inicio": "2026-11-12",
-    "fim": "2026-12-12"
+    "inicio": "2026-11-13",
+    "fim": "2026-12-13"
   },
   "saude_hoje": {
     "fc_repouso": null,
@@ -18,41 +18,41 @@
     "hidratacao_ml": null
   },
   "saude_ontem": {
-    "fc_repouso": 58,
-    "stress_medio": 28,
-    "passos": 5648,
-    "calorias_ativas": 378.0,
-    "body_battery_carregado": 58,
-    "body_battery_gasto": 45
+    "fc_repouso": 65,
+    "stress_medio": 39,
+    "passos": 5188,
+    "calorias_ativas": 117.0,
+    "body_battery_carregado": 32,
+    "body_battery_gasto": 23
   },
   "sono": {
-    "data": "2026-12-11",
-    "duracao_total_min": 330,
-    "profundo_min": 60,
-    "rem_min": 56,
-    "leve_min": 214,
+    "data": "2026-12-12",
+    "duracao_total_min": 309,
+    "profundo_min": 58,
+    "rem_min": 67,
+    "leve_min": 184,
     "acordado_min": 5,
     "numero_despertares": 0,
-    "score_geral": 76,
+    "score_geral": 65,
     "score_classificacao": "FAIR",
-    "rem_percentual": 17,
+    "rem_percentual": 22,
     "duracao_classificacao": "FAIR",
-    "stress_sono_classificacao": "GOOD",
-    "spo2_media": null,
-    "spo2_minima": null,
-    "spo2_maxima": null,
-    "respiracao_media": 16.0,
-    "stress_medio_sono": 19.0,
-    "fc_media_sono": 63.0,
+    "stress_sono_classificacao": "POOR",
+    "spo2_media": 95.0,
+    "spo2_minima": 82,
+    "spo2_maxima": 100,
+    "respiracao_media": 18.0,
+    "stress_medio_sono": 34.0,
+    "fc_media_sono": 72.0,
     "hrv_noturno": null,
     "hrv_status": null,
-    "feedback": "POSITIVE_CONTINUOUS"
+    "feedback": "NEGATIVE_NOT_RESTORATIVE"
   },
   "sono_semana_anterior": {
-    "data": "2026-12-05",
-    "duracao_total_min": 259,
-    "score_geral": 61,
-    "spo2_minima": 82
+    "data": "2026-12-06",
+    "duracao_total_min": 0,
+    "score_geral": null,
+    "spo2_minima": null
   },
   "prontidao_treino": {
     "score": null,
@@ -69,19 +69,19 @@
     "recuperacao_necessaria_min": null
   },
   "composicao_corporal": {
-    "peso_kg": 74.0,
-    "data_peso": "2026-11-12",
+    "peso_kg": 74.2,
+    "data_peso": "2026-11-13",
     "gordura_percentual": null,
     "massa_muscular_kg": null
   },
   "fitness": {
     "vo2max": 48.0,
-    "fitness_age": 38.732859118414666,
+    "fitness_age": 39.417793986721925,
     "fitness_age_cronologica": 44,
     "fc_repouso_historico": 61,
-    "dias_vigorosos_media": 2.5,
-    "minutos_vigorosos_media": 78.6,
-    "gordura_percentual_fitness": 19.2,
+    "dias_vigorosos_media": 2.6,
+    "minutos_vigorosos_media": 78.8,
+    "gordura_percentual_fitness": 19.4,
     "fc_limiar": 172,
     "ftp": null
   },
