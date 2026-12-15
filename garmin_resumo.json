@@ -1,8 +1,8 @@
 {
-  "sincronizado_em": "2026-12-14",
+  "sincronizado_em": "2026-12-15",
   "periodo": {
-    "inicio": "2026-11-14",
-    "fim": "2026-12-14"
+    "inicio": "2026-11-15",
+    "fim": "2026-12-15"
   },
   "saude_hoje": {
     "fc_repouso": null,
@@ -18,41 +18,41 @@
     "hidratacao_ml": null
   },
   "saude_ontem": {
-    "fc_repouso": 61,
-    "stress_medio": 30,
-    "passos": 9824,
-    "calorias_ativas": 676.0,
-    "body_battery_carregado": 60,
-    "body_battery_gasto": 51
+    "fc_repouso": 62,
+    "stress_medio": 39,
+    "passos": 5772,
+    "calorias_ativas": 424.0,
+    "body_battery_carregado": 36,
+    "body_battery_gasto": 45
   },
   "sono": {
-    "data": "2026-12-13",
-    "duracao_total_min": 607,
-    "profundo_min": 97,
-    "rem_min": 116,
-    "leve_min": 394,
-    "acordado_min": 16,
-    "numero_despertares": 1,
-    "score_geral": 88,
-    "score_classificacao": "GOOD",
+    "data": "2026-12-14",
+    "duracao_total_min": 329,
+    "profundo_min": 73,
+    "rem_min": 63,
+    "leve_min": 193,
+    "acordado_min": 5,
+    "numero_despertares": 0,
+    "score_geral": 75,
+    "score_classificacao": "FAIR",
     "rem_percentual": 19,
-    "duracao_classificacao": "EXCELLENT",
-    "stress_sono_classificacao": "GOOD",
-    "spo2_media": 94.0,
-    "spo2_minima": 83,
+    "duracao_classificacao": "FAIR",
+    "stress_sono_classificacao": "FAIR",
+    "spo2_media": 95.0,
+    "spo2_minima": 81,
     "spo2_maxima": 100,
     "respiracao_media": 17.0,
-    "stress_medio_sono": 19.0,
-    "fc_media_sono": 64.0,
+    "stress_medio_sono": 23.0,
+    "fc_media_sono": 66.0,
     "hrv_noturno": null,
     "hrv_status": null,
-    "feedback": "POSITIVE_LONG_AND_CALM"
+    "feedback": "POSITIVE_DEEP"
   },
   "sono_semana_anterior": {
-    "data": "2026-12-07",
-    "duracao_total_min": 462,
-    "score_geral": 82,
-    "spo2_minima": 86
+    "data": "2026-12-08",
+    "duracao_total_min": 370,
+    "score_geral": 81,
+    "spo2_minima": 81
   },
   "prontidao_treino": {
     "score": null,
@@ -69,23 +69,45 @@
     "recuperacao_necessaria_min": null
   },
   "composicao_corporal": {
-    "peso_kg": 74.3,
-    "data_peso": "2026-11-14",
+    "peso_kg": 74.5,
+    "data_peso": "2026-11-15",
     "gordura_percentual": null,
     "massa_muscular_kg": null
   },
   "fitness": {
     "vo2max": 48.0,
-    "fitness_age": 39.204238159741315,
+    "fitness_age": 40.0346060414743,
     "fitness_age_cronologica": 44,
     "fc_repouso_historico": 61,
-    "dias_vigorosos_media": 2.6,
-    "minutos_vigorosos_media": 83.1,
-    "gordura_percentual_fitness": 20.0,
+    "dias_vigorosos_media": 2.8,
+    "minutos_vigorosos_media": 83.8,
+    "gordura_percentual_fitness": 20.4,
     "fc_limiar": 172,
     "ftp": null
   },
   "atividades_recentes": [
+    {
+      "nome": "Força",
+      "data": "2026-12-14 07:09:41",
+      "tipo": "strength_training",
+      "duracao_min": 40.7,
+      "distancia_km": 0.0,
+      "fc_media": 105.0,
+      "fc_max": 149.0,
+      "calorias": 219.0,
+      "efeito_aerobico": 1.0,
+      "carga_treino": 24.9212646484375,
+      "label_treino": "ANAEROBIC_CAPACITY",
+      "z1_min": 4.4,
+      "z2_min": 2.7,
+      "z3_min": 0.8,
+      "z4_min": 0.0,
+      "z5_min": 0.0,
+      "ritmo_medio_km": null,
+      "body_battery_delta": -3,
+      "potencia_media": null,
+      "vo2max": null
+    },
     {
       "nome": "Subir escada",
       "data": "2026-12-13 10:33:19",
@@ -171,28 +193,6 @@
       "z5_min": 0.0,
       "ritmo_medio_km": null,
       "body_battery_delta": -3,
-      "potencia_media": null,
-      "vo2max": null
-    },
-    {
-      "nome": "Força",
-      "data": "2026-12-11 06:07:18",
-      "tipo": "strength_training",
-      "duracao_min": 45.4,
-      "distancia_km": 0.0,
-      "fc_media": 93.0,
-      "fc_max": 156.0,
-      "calorias": 192.0,
-      "efeito_aerobico": 0.699999988079071,
-      "carga_treino": 11.003997802734375,
-      "label_treino": "AEROBIC_BASE",
-      "z1_min": 2.9,
-      "z2_min": 2.3,
-      "z3_min": 0.8,
-      "z4_min": 0.0,
-      "z5_min": 0.0,
-      "ritmo_medio_km": null,
-      "body_battery_delta": -5,
       "potencia_media": null,
       "vo2max": null
     }
